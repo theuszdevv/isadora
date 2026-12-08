@@ -1,5 +1,5 @@
 // Configure o número no formato internacional: código do país + DDD + número, sem espaços.
-const WHATSAPP_NUMBER = "5500000000000";
+const WHATSAPP_NUMBER = "5531998209230";
 
 const DECKS = {
   amor: {
